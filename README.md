@@ -6,9 +6,11 @@
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
 #### Hexlet tests and linter status:
+
 [![Actions Status](https://github.com/kronnoss37/frontend-project-46/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/kronnoss37/frontend-project-46/actions)
 
 #### GenDiff
+
 [![CI](https://github.com/kronnoss37/frontend-project-46/actions/workflows/ci.yml/badge.svg)](https://github.com/kronnoss37/frontend-project-46/actions/workflows/ci.yml)
 [![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=kronnoss37_frontend-project-46&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=kronnoss37_frontend-project-46)
 [![Bugs](https://sonarcloud.io/api/project_badges/measure?project=kronnoss37_frontend-project-46&metric=bugs)](https://sonarcloud.io/summary/new_code?id=kronnoss37_frontend-project-46)
@@ -31,6 +33,7 @@ GenDiff умеет принимать через командную строку
 ## 📂 Поддерживаемые форматы
 
 ### Входные файлы
+
 - JSON
 - YAML / YML
 
@@ -42,11 +45,11 @@ GenDiff умеет принимать через командную строку
 
 ## ✨ Возможности
 
-- 🔍 Сравнение вложенных структур любой глубины  
-- 📄 Поддержка JSON и YAML  
-- 🧾 Несколько форматов отображения результата  
-- 🧪 Покрытие тестами (Jest)  
-- ⚙️ Удобный CLI-интерфейс  
+- 🔍 Сравнение вложенных структур любой глубины
+- 📄 Поддержка JSON и YAML
+- 🧾 Несколько форматов отображения результата
+- 🧪 Покрытие тестами (Jest)
+- ⚙️ Удобный CLI-интерфейс
 - 📚 Может работать как библиотека
 
 ## 🛠 Используемые технологии
@@ -76,40 +79,48 @@ npm link
 ## 🧭 Примеры использования
 
 #### Вывод справки об cli-утилите
+
 ```bash
 gendiff -h
 ```
 
 #### Общий формат команды
+
 ```bash
 gendiff [options] <filepath1> <filepath2>
 ```
+
 - `[options]` — дополнительные параметры (например, формат вывода)
 - `<filepath1> <filepath2>` - пути до файлов
 
 #### Сравнение JSON-файлов
+
 ```bash
 # Example with ready-made json files
 gendiff __fixtures__/file1.json __fixtures__/file2.json
 ```
 
 #### Сравнение YAML-файлов
+
 ```bash
 # Example with ready-made yml files
 gendiff __fixtures__/file1.yml __fixtures__/file2.yml
 ```
 
 #### Использование формата stylish (по умолчанию)
+
 ```bash
 gendiff __fixtures__/file1.json __fixtures__/file2.json
 ```
 
 #### Использование формата json
+
 ```bash
 gendiff -f json __fixtures__/file1.json __fixtures__/file2.json
 ```
 
 #### Использование формата plain text
+
 ```bash
 gendiff -f plain __fixtures__/file1.json __fixtures__/file2.json
 ```
@@ -123,10 +134,13 @@ See how to compare two yml files:
 [![asciicast](https://asciinema.org/a/roAepCshvpGBmjFxQZ8SZgi4c.svg)](https://asciinema.org/a/roAepCshvpGBmjFxQZ8SZgi4c) -->
 
 #### 1. Пример запуска приложения, используя Stylish format (форматы файлов: json и yml):
+
 [![asciicast](https://asciinema.org/a/eTleFAKumHYA9xLJH2BgIJpHb.svg)](https://asciinema.org/a/eTleFAKumHYA9xLJH2BgIJpHb)
 
 #### 2. Пример запуска приложения, используя Plain format (форматы файлов: json и yml):
+
 [![asciicast](https://asciinema.org/a/3iAORfA4olmLECv5Ut8dmajey.svg)](https://asciinema.org/a/3iAORfA4olmLECv5Ut8dmajey)
 
 #### 3. Пример запуска приложения, используя JSON format (форматы файлов: json и yml):
+
 [![asciicast](https://asciinema.org/a/xNqbUh2rwp4f4YqtUf1Ej1uMw.svg)](https://asciinema.org/a/xNqbUh2rwp4f4YqtUf1Ej1uMw)
